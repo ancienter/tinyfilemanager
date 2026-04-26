@@ -154,13 +154,13 @@ $external = array(
     'css-bootstrap'        => '<link href="/static/bootstrap-5.3.3/css/bootstrap.css" rel="stylesheet">',
     'css-dropzone'         => '<link href="/static/dropzone-5.9.3/min/dropzone.min.css" rel="stylesheet">',
     'css-font-awesome'     => '<link href="/static/font-awesome-4.7.0/css/font-awesome.css" rel="stylesheet">',
-    'css-highlightjs'      => '<link href="/static/highlight.js-11.9.0/styles/' . $highlightjs_style . '.min.css" rel="stylesheet">',
+    'css-highlightjs'      => '<link href="/static/highlight.js-11.9.0/styles/' . $highlightjs_style . '.css" rel="stylesheet">',
     'js-ace'               => '<script src="/static/ace-1.32.2/ace.js"></script>',
     'js-bootstrap'         => '<script src="/static/bootstrap-5.3.3/js/bootstrap.bundle.js"></script>',
     'js-dropzone'          => '<script src="/static/dropzone-5.9.3/min/dropzone.min.js"></script>',
     'js-jquery'            => '<script src="/static/jquery-3.6.1/jquery.js"></script>',
     'js-jquery-datatables' => '<script src="/static/dataTables-1.13.1/jquery.dataTables.min.js"></script>',
-    'js-highlightjs'       => '<script src="/static/highlight.js-11.9.0/es/highlight.min.js"></script>',
+    'js-highlightjs'       => '<script src="/static/highlight.js-11.9.0/es/index.js"></script>',
 //    'pre-jsdelivr'         => '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/><link rel="dns-prefetch" href="https://cdn.jsdelivr.net"/>',
 //    'pre-cloudflare'       => '<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin/><link rel="dns-prefetch" href="https://cdnjs.cloudflare.com"/>'
 );
