@@ -10,17 +10,12 @@
 FROM php:7.4-cli-alpine
 
 # if run in China
-# RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.aliyun.com/g' /etc/apk/repositories
+RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.aliyun.com/g' /etc/apk/repositories
 
-RUN apk add --no-cache \
-    libzip-dev \
-    oniguruma-dev
-
-RUN docker-php-ext-install \
-    zip 
-
+RUN apk add --no-cache libzip-dev oniguruma-dev
+RUN docker-php-ext-install zip
+RUN mkdir -p /data
 WORKDIR /var/www/html
-
-COPY tinyfilemanager.php index.php
-
+COPY index.php index.php
+COPY translation.json translation.json
 CMD ["sh", "-c", "php -S 0.0.0.0:80"]
