@@ -151,15 +151,15 @@ if (is_readable($config_file)) {
 
 // External CDN resources that can be used in the HTML (replace for GDPR compliance)
 $external = array(
-    'css-bootstrap'        => '<link href="/static/bootstrap-5.3.3/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">',
+    'css-bootstrap'        => '<link href="/static/bootstrap-5.3.3/css/bootstrap.css" rel="stylesheet">',
     'css-dropzone'         => '<link href="/static/dropzone-5.9.3/min/dropzone.min.css" rel="stylesheet">',
-    'css-font-awesome'     => '<link href="/static/font-awesome-4.7.0/css/font-awesome.css" rel="stylesheet" crossorigin="anonymous">',
+    'css-font-awesome'     => '<link href="/static/font-awesome-4.7.0/css/font-awesome.css" rel="stylesheet">',
     'css-highlightjs'      => '<link href="/static/highlight.js-11.9.0/styles/' . $highlightjs_style . '.min.css" rel="stylesheet">',
     'js-ace'               => '<script src="/static/ace-1.32.2/ace.js"></script>',
-    'js-bootstrap'         => '<script src="/static/bootstrap-5.3.3/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>',
+    'js-bootstrap'         => '<script src="/static/bootstrap-5.3.3/js/bootstrap.bundle.js"></script>',
     'js-dropzone'          => '<script src="/static/dropzone-5.9.3/min/dropzone.min.js"></script>',
-    'js-jquery'            => '<script src="/static/jquery-3.6.1/jquery.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>',
-    'js-jquery-datatables' => '<script src="/static/dataTables-1.13.1/jquery.dataTables.min.js" crossorigin="anonymous" defer></script>',
+    'js-jquery'            => '<script src="/static/jquery-3.6.1/jquery.js"></script>',
+    'js-jquery-datatables' => '<script src="/static/dataTables-1.13.1/jquery.dataTables.min.js"></script>',
     'js-highlightjs'       => '<script src="/static/highlight.js-11.9.0/es/highlight.min.js"></script>',
 //    'pre-jsdelivr'         => '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/><link rel="dns-prefetch" href="https://cdn.jsdelivr.net"/>',
 //    'pre-cloudflare'       => '<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin/><link rel="dns-prefetch" href="https://cdnjs.cloudflare.com"/>'
